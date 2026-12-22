@@ -1,0 +1,3 @@
+Databases store and organize information.
+SQL is used to query relational databases.
+Python can interact with database systems.

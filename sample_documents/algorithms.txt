@@ -1,0 +1,3 @@
+Algorithms are used to solve computational problems.
+Searching and sorting are common algorithms.
+Data structures help organize information.
